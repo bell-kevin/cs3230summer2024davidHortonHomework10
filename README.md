@@ -2,6 +2,18 @@
 
 # 
 
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework10/blob/main/screenshots/Screenshot%20from%202024-07-09%2020-49-22.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework10/blob/main/screenshots/Screenshot%20from%202024-07-09%2020-49-53.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework10/blob/main/screenshots/Screenshot%20from%202024-07-09%2020-50-21.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework10/blob/main/screenshots/Screenshot%20from%202024-07-09%2020-50-40.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework10/blob/main/screenshots/Screenshot%20from%202024-07-09%2020-51-34.png)
+
+![p](https://github.com/bell-kevin/cs3230summer2024davidHortonHomework10/blob/main/screenshots/Screenshot%20from%202024-07-09%2020-52-01.png)
+
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
 
